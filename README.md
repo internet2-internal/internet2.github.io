@@ -1,2 +1,2 @@
 # internet2.github.io
-Internet2 Github Public Web Pages 
+For now, a sandbox for Internet2 Github Public Web Pages 
